@@ -1,0 +1,16 @@
+training rows (OpenMDAO DOEDriver evaluations, post-feasibility-filter): 49897
+  internal fit/val split for attempt selection: 44908 fit / 4989 val
+held-out rows (disjoint seed, evaluated by the real OpenMDAO model, never interpolated): 5000
+attempt 1/3: hidden=64 epochs=120 lr=0.001 -> internal val mean relative error 0.1466% (9.5s)
+attempt 1: internal validation error already at or below the 0.9% target; stopping early.
+
+Best attempt on internal validation: hidden=64 epochs=120 (internal val mean relative error 0.1466%)
+
+=== FINAL held-out evaluation (5,000 rows, touched once) ===
+mean relative error, overall: 0.1463%
+mean relative error, per output: {'specific_thrust': 0.11954573241236047, 'tsfc': 0.17313126087024674}
+median relative error, overall: 0.1050%
+max relative error, overall: 2.4095%
+target: within 0.9% mean relative error. Met: True
+
+Saved model to C:\Users\Manas\Downloads\Total Job Application process flow\projects\turbofan-cycle-design-surrogate\models\surrogate.pt

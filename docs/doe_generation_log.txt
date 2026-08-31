@@ -1,0 +1,12 @@
+=== Training DOE: OpenMDAO DOEDriver + LatinHypercubeGenerator, target 50,000 points, seed=0 ===
+DOEDriver ran 50000 cases in 104.86s (2.0973 ms/case); requested exactly 50000: True
+Feasibility filter (cycle_model.turbofan_cycle.is_feasible): 103 of 50000 rejected, 49897 kept for training/eval.
+Wrote C:\Users\Manas\Downloads\Total Job Application process flow\projects\turbofan-cycle-design-surrogate\data\doe_dataset.csv (49897 rows)
+
+=== Held-out DOE: OpenMDAO DOEDriver + LatinHypercubeGenerator, target 5,000 points, seed=12345 (disjoint from training seed) ===
+DOEDriver ran 5100 cases in 12.40s (2.4304 ms/case); requested exactly 5100: True
+Feasibility filter: 15 of 5100 rejected, 5085 kept.
+Trimmed held-out set to exactly 5,000 rows (had 5085 feasible).
+Wrote C:\Users\Manas\Downloads\Total Job Application process flow\projects\turbofan-cycle-design-surrogate\data\heldout_dataset.csv (5000 rows)
+
+SUMMARY: training_raw_evaluations=50000 training_feasible_rows=49897 heldout_raw_evaluations=5100 heldout_feasible_rows=5000

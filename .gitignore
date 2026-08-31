@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OpenMDAO auto-generated N2/report directories (one per Problem.setup()
+# call site, named after the invoking script)
+__main___out/
+__main__2_out/
+generate_doe_out/
+generate_doe2_out/
+speed_out/
+*_out/.openmdao_out/
+
+# Regenerable datasets: exact regenerate command is
+#   python -m doe.generate_doe
+# writes data/doe_dataset.csv (49,897 feasible rows, LatinHypercubeGenerator
+# seed=0) and data/heldout_dataset.csv (5,000 feasible rows, disjoint
+# seed=12345), both deterministic given those fixed seeds.
+data/*.csv
+data/_test_doe.sql
+
+# IDE / misc
+.vscode/
+.idea/
+*.log

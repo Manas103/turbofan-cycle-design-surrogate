@@ -1,0 +1,15 @@
+{
+  "attempts_tried": 1,
+  "best_hidden": 64,
+  "best_epochs": 120,
+  "heldout_rows": 5000,
+  "mean_relative_error_pct_overall": 0.1463384966413036,
+  "mean_relative_error_pct_per_output": {
+    "specific_thrust": 0.11954573241236047,
+    "tsfc": 0.17313126087024674
+  },
+  "median_relative_error_pct_overall": 0.10499642077864023,
+  "max_relative_error_pct_overall": 2.409547243931015,
+  "target_pct": 0.9,
+  "meets_target": true
+}

@@ -1,0 +1,9 @@
+=== Surrogate: 100000 candidates, one batched PyTorch forward pass ===
+surrogate elapsed: 0.0077s
+
+=== Solver: 100000 candidates, real OpenMDAO Problem.run_model(), one call per point ===
+solver elapsed (100000 points): 14.27s (0.1427 ms/point)
+(100000 points run for real, not extrapolated)
+
+speedup (solver time at 100000 points / surrogate time at 100000 points): 1843.8x
+surrogate: 0.0077s vs solver: 14.27s (0.24 min) [measured]
